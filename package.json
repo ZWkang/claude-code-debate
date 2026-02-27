@@ -1,0 +1,87 @@
+{
+  "name": "claude-code-debate",
+  "type": "module",
+  "version": "0.0.1",
+  "packageManager": "pnpm@10.13.1",
+  "description": "Multi-agent debate CLI tool powered by Claude Agent SDK",
+  "publishConfig": {
+    "access": "public"
+  },
+  "author": {
+    "name": "zwkang",
+    "email": "kang95630@gmail.com"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zwkang/claude-code-debate.git"
+  },
+  "bugs": "https://github.com/zwkang/claude-code-debate/issues",
+  "keywords": [
+    "claude",
+    "debate",
+    "multi-agent",
+    "ai",
+    "cli"
+  ],
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./cli": {
+      "types": "./dist/cli.d.ts",
+      "import": "./dist/cli.js"
+    }
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "typesVersions": {
+    "*": {
+      "*": [
+        "./dist/*",
+        "./dist/index.d.ts"
+      ]
+    }
+  },
+  "bin": {
+    "claude-code-debate": "./dist/cli.js"
+  },
+  "files": [
+    "bin",
+    "dist"
+  ],
+  "scripts": {
+    "dev": "tsdown --watch",
+    "lint": "eslint --cache .",
+    "lint:fix": "eslint --fix .",
+    "test": "vitest run",
+    "build": "tsdown",
+    "start": "tsx src/cli.ts",
+    "release": "pnpm publish",
+    "bump:version": "bumpp",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "pnpm run build",
+    "update:deps": "taze major -lr"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.2.59",
+    "cac": "^6.7.14",
+    "chalk": "^5.4.1",
+    "ora": "^8.2.0"
+  },
+  "devDependencies": {
+    "@antfu/eslint-config": "^4.16.2",
+    "@types/node": "^25.3.1",
+    "bumpp": "^10.2.0",
+    "eslint": "^9.31.0",
+    "taze": "^19.1.0",
+    "tsdown": "^0.12.9",
+    "tsx": "^4.20.3",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.4"
+  }
+}
