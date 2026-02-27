@@ -235,6 +235,16 @@ pnpm build
 
 ---
 
+## Built by AI
+
+> **本项目从架构设计、代码实现、测试用例到文档撰写，100% 由 AI 完成。**
+>
+> 人类仅提供需求意图与最终审阅，所有源代码、Prompt 工程、CI/CD 配置和本 README 均由 [Claude Code](https://claude.ai) 生成。
+>
+> 这本身就是多智能体协作能力的一次自证 — 一个由 AI 构建的工具，用于让 AI 互相辩论。
+
+---
+
 ## License
 
 [MIT](./LICENSE) License &copy; 2022 [zwkang](https://github.com/zwkang)
