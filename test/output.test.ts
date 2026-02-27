@@ -1,6 +1,6 @@
+import type { DebateResult } from '../src/types'
 import { describe, expect, it } from 'vitest'
 import { generateMarkdownReport } from '../src/output/markdown'
-import type { DebateResult } from '../src/types'
 
 describe('generateMarkdownReport', () => {
   const mockResult: DebateResult = {

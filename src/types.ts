@@ -145,13 +145,13 @@ export interface DebateErrorEvent {
 }
 
 /** Union of all debate streaming events. */
-export type DebateEvent =
-  | DebateStartEvent
-  | RoundStartEvent
-  | AgentStartEvent
-  | AgentTextEvent
-  | AgentEndEvent
-  | RoundEndEvent
-  | VerdictEvent
-  | DebateEndEvent
-  | DebateErrorEvent
+export type DebateEvent
+  = | DebateStartEvent
+    | RoundStartEvent
+    | AgentStartEvent
+    | AgentTextEvent
+    | AgentEndEvent
+    | RoundEndEvent
+    | VerdictEvent
+    | DebateEndEvent
+    | DebateErrorEvent

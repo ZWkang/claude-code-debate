@@ -1,3 +1,4 @@
+import type { DebateRound } from '../src/types'
 import { describe, expect, it } from 'vitest'
 import {
   buildConPrompt,
@@ -10,7 +11,6 @@ import {
   parseJudgeFinalResponse,
   parseJudgeRoundResponse,
 } from '../src/agents/prompts'
-import type { DebateRound } from '../src/types'
 
 describe('pro agent prompts', () => {
   it('should build system prompt with role guidance in Chinese', () => {

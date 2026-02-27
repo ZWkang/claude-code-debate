@@ -1,13 +1,13 @@
-import { beforeEach, describe, expect, it, vi } from 'vitest'
 import type { DebateEvent } from '../src/types'
+import { query } from '@anthropic-ai/claude-agent-sdk'
+import { beforeEach, describe, expect, it, vi } from 'vitest'
+
 import { createMockQueryStream } from './fixtures/mock-stream'
 
 // Mock the SDK's query function
 vi.mock('@anthropic-ai/claude-agent-sdk', () => ({
   query: vi.fn(),
 }))
-
-import { query } from '@anthropic-ai/claude-agent-sdk'
 
 const mockQuery = vi.mocked(query)
 

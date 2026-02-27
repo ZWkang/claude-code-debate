@@ -3,11 +3,11 @@ export { generateMarkdownReport } from './output/markdown'
 export { renderDebate } from './output/terminal'
 
 export type {
+  Argument,
   DebateConfig,
+  DebateEvent,
   DebateResult,
   DebateRound,
-  DebateEvent,
-  Argument,
-  RoundScore,
   FinalVerdict,
+  RoundScore,
 } from './types'

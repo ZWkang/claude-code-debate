@@ -8,6 +8,7 @@ import type {
   FinalVerdict,
   RoundScore,
 } from './types'
+import process from 'node:process'
 import { query } from '@anthropic-ai/claude-agent-sdk'
 import {
   createConQuery,

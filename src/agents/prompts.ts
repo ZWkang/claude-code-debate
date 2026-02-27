@@ -207,7 +207,7 @@ export function parseJudgeFinalResponse(text: string): {
 
 function extractJson(text: string): string {
   // Try to extract JSON from markdown code fences
-  const fenceMatch = text.match(/```(?:json)?\s*([\s\S]*?)\n?```/)
+  const fenceMatch = text.match(/```[^\n]*\n([\s\S]*?)\n?```/)
   if (fenceMatch)
     return fenceMatch[1].trim()
 
@@ -287,9 +287,11 @@ function extractFieldsFallback(raw: string): Record<string, any> {
   if (momentsMatch) {
     const items: string[] = []
     const itemRegex = /"((?:[^"\\]|\\.)*)"/g
-    let m: RegExpExecArray | null
-    while ((m = itemRegex.exec(momentsMatch[1])) !== null)
+    let m: RegExpExecArray | null = itemRegex.exec(momentsMatch[1])
+    while (m !== null) {
       items.push(m[1])
+      m = itemRegex.exec(momentsMatch[1])
+    }
     result.keyMoments = items
   }
 
